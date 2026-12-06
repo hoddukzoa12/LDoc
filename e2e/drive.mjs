@@ -19,7 +19,7 @@ const mode = process.argv[2] ?? "smoke";
 const out = join(import.meta.dirname, "../e2e-out");
 mkdirSync(out, { recursive: true });
 const BASE = "http://127.0.0.1:5180/?today=2026-11-20";
-const MINIBROWSER = "/usr/lib/x86_64-linux-gnu/webkit2gtk-4.1/MiniBrowser";
+const MINIBROWSER = `/usr/lib/${{ x64: "x86_64", arm64: "aarch64" }[process.arch]}-linux-gnu/webkit2gtk-4.1/MiniBrowser`;
 const HOLD = 2600;
 
 const webdriver = spawn("WebKitWebDriver", ["--port=4446"], { stdio: "ignore" });
