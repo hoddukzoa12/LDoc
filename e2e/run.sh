@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Runs on the sandbox: install, build, serve the build, drive it, check the texts.
+# Runs on Linux with the packages in e2e/Dockerfile: install, build, serve the build, drive it, check the texts.
 #   bash e2e/run.sh smoke|film|scenario2|parse|ime ...
 set -euo pipefail
 cd "$(dirname "$0")/.."
